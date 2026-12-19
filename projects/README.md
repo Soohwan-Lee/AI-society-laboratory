@@ -25,6 +25,6 @@ AI-Society Laboratory hosts multiple independent research projects under `projec
 ## Adding a New Public Project
 
 1. Confirm with the researcher that the project is ready for public GitHub listing.
-2. Create `projects/<lowercase-hyphen-slug>/` with `README.md`, `HANDOFF.md`, and `ETHICS.md` (from `docs/templates/project/` once created).
+2. Copy the starter template from [`docs/templates/project/`](../docs/templates/project/) (see [`docs/templates/README.md`](../docs/templates/README.md)) into `projects/<lowercase-hyphen-slug>/` and fill in `README.md`, `HANDOFF.md`, and `ETHICS.md`.
 3. Create a matching Korean folder under the private Obsidian vault (`20 프로젝트/<프로젝트명>/`) for plain-language working notes.
-4. Register the project in the table above and record its kickoff in [`docs/LOG.md`](../docs/LOG.md).
+4. **Top-level orchestrator only:** Register the project in the table above (mirroring the authoritative `Status` field in `projects/<slug>/README.md`) and record its kickoff in [`docs/LOG.md`](../docs/LOG.md) and [`docs/HANDOFF.md`](../docs/HANDOFF.md). Delegated subagents report outcomes back instead of editing root lab state directly.
