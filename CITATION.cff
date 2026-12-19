@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "AI-Society Laboratory"
+message: "If you use code, prompts, rubrics, or research artifacts from AI-Society Laboratory, please cite this repository."
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "Soohwan"
+repository-code: "https://github.com/Soohwan-Lee/AI-society-laboratory"
+url: "https://github.com/Soohwan-Lee/AI-society-laboratory"
+abstract: "An open-science multi-project laboratory exploring AI for Social Science across social psychology, sociology, HCI, multi-agent simulation, online discourse analysis, AI-mediated social influence, and computational literature synthesis."
+keywords:
+  - AI for Social Science
+  - computational social science
+  - social psychology
+  - sociology
+  - human-computer interaction
+  - multi-agent simulation
+  - online discourse analysis
+license:
+  - MIT
+  - CC-BY-4.0
+date-released: "2026-12-19"
